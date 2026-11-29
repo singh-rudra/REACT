@@ -14,10 +14,14 @@ function App() {
   const addValue = ()=>{
     if(counter<20)
       setCounter(counter+1)
+    else
+      alert("Value can't be greter than 20")
   }
   const decValue = ()=>{
     if(counter>0)
       setCounter(counter-1)
+    else
+      alert("Value can't be less than 0")
   }
   
   return (
