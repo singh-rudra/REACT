@@ -66,5 +66,5 @@ createRoot(document.getElementById('root')).render(
 )
 
 // we can only create one createRoot but if we create multiplt createRoot last one override all.
-
+// createRoot() method => behind. the scene it creates DOM like structure
 // jsx = java script ka andar html mix hai.
