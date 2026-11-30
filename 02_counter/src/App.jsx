@@ -12,8 +12,10 @@ function App() {
   let [counter,setCounter] = useState(0) // here 0 is default value & In parameter we pass any thing
 
   const addValue = ()=>{
-    if(counter<20)
-      setCounter(counter+1)
+    if(counter<20){
+      setCounter(prevcounter => prevcounter+1)
+    }  
+      
     else
       alert("Value can't be greter than 20")
   }
